@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>House of Moment | Everyday is a Moment</title><link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header id="nav"><a class="logo" href="#home"><img src="favicon.svg" alt="" width="30">HOUSE OF MOMENT</a>
+<button id="burger" aria-label="Menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#moments">Moments</a><a href="#events">Events</a><a href="#contact">Contact</a><a class="btn" href="#menu">View Our Menu</a></nav></header>
+<main>
+<section id="home" class="hero"><div><h1>Everyday is a Moment.</h1><p>Good food, great coffee, and meaningful moments. Find your comfort in every visit.</p>
+<a class="btn" href="#menu">Explore Our Menu</a> <a class="link" href="#space">Discover Our Space</a><p>Your everyday place to be.</p></div><img data-img="hero" alt="Interior café modern" fetchpriority="high"></section>
+<section id="about" class="split"><div><h2>More than just a place.</h2><p>At House of Moment, we believe that the best memories are made in the simplest moments. From your morning coffee to a long afternoon conversation, we're here to make every visit special.</p></div>
+<div class="collage"><img data-img="interior" alt="Suasana café"><img data-img="coffee" alt="Secangkir kopi"><img data-img="breakfast" alt="Sarapan"></div></section>
+<section id="menu"><h2>A taste for every moment.</h2><div id="filters"></div><div id="list" class="grid"></div></section>
+<section class="era"><div><img src="favicon.svg" alt="House of Moment" width="44"><h2>The New Era.</h2><p>A sweet and refreshing layer, made for every moment.</p><p><b>Dirty Latte</b><br>Cold milk meets rich espresso.</p><p><b>Mont Blanc</b><br>Cold brew with vanilla cream.</p></div><div class="duo"><img data-img="latte" alt="Dirty Latte"><img data-img="iced" alt="Mont Blanc"></div></section>
+<section class="posters"><article><h2>The Morning Moment</h2><p>Every great morning starts with a good breakfast.</p><div class="duo"><img data-img="breakfast" alt="Breakfast platter"><img data-img="sandwich" alt="Sandwich"><img data-img="coffee" alt="Coffee"><img data-img="bowl" alt="Breakfast bowl"></div><p data-cfg="morning"></p></article>
+<article><h2>Lunch on Moment</h2><p>Everyone deserves a good lunch.</p><div class="duo"><img data-img="pasta" alt="Pasta"><img data-img="bowl" alt="Rice bowl"></div><p data-cfg="lunch"></p><a class="btn" href="#menu">Explore the Menu</a></article></section>
+<section id="moments"><h2>Captured moments.</h2><div id="gallery" class="masonry"></div></section>
+<section id="events"><h2>Here comes the moment.</h2><div id="eventList" class="rail"></div></section>
+<section id="space"><h2>Your space, your moment.</h2><div id="spaces" class="rail"></div></section>
+<section id="contact" class="split"><div><h2>Come find us.</h2><p><i data-lucide="map-pin"></i> <span data-cfg="address"></span></p><p><i data-lucide="clock"></i> <span data-cfg="hours"></span></p>
+<p><a id="wa"><i data-lucide="phone"></i> WhatsApp</a></p><p><a id="ig"><i data-lucide="instagram"></i> Instagram</a></p><a class="btn" id="dir" target="_blank" rel="noopener">Get Directions</a></div><iframe id="map" title="Peta lokasi" loading="lazy"></iframe></section>
+</main>
+<footer><b>HOUSE OF MOMENT</b><p>Everyday is a Moment.</p><p><a href="#about">About</a> <a href="#menu">Menu</a> <a href="#events">Events</a> <a href="#contact">Contact</a></p><small>© <span id="year"></span> House of Moment</small></footer>
+<a id="top" href="#home" aria-label="Back to top"><i data-lucide="arrow-up"></i></a>
+<dialog id="box"><img alt=""><p></p><button data-step="-1" aria-label="Previous"><i data-lucide="chevron-left"></i></button><button data-step="1" aria-label="Next"><i data-lucide="chevron-right"></i></button><button data-close aria-label="Close"><i data-lucide="x"></i></button></dialog>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script><script src="config.js"></script><script src="app.js"></script></body></html>
